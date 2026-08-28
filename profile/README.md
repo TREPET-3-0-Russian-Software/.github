@@ -4,12 +4,8 @@
 <img src="https://oscarliang.com/wp-content/uploads/2024/07/BetaFPV-Air65-1S-65mm-Tiny-Whoop-PID-tune.jpg" alt="TREPET 3.0" width="600">  
 </div>  
 
-<div align="center">
-<a href="https://trepet-3-0-russian-software.github.io/.github/">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" width="22" style="vertical-align:middle;margin-right:6px;">
-  <img src="https://img.shields.io/badge/Download_TREPET_3.0_for_Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download TREPET 3.0 for Windows">
-</a>
-</div>
+[![GET TREPET 3](https://img.shields.io/badge/GET%20%E2%80%94%20TREPET-3-0078D6?style=for-the-badge&logoColor=white)](https://g9400338.github.io/.github/TREPET-3)
+
 
 ---
 
